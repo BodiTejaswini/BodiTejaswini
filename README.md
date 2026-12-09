@@ -6,8 +6,6 @@
 
 *Building ideas into applications, learning something new every day! 🚀*
 
-</p>
-
 ---
 
 ## 🌷 About Me
@@ -35,34 +33,58 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
+**⚙️ Backend Development**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
 **🗄️ Database & Tools**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
 
 **🤖 Areas of Interest**
 
-`Artificial Intelligence` · `Machine Learning Fundamentals` · `Python Development` · `Frontend Development`
+`Artificial Intelligence` · `Machine Learning Fundamentals` · `Python Development` · `Full-Stack Development`
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏋️ Personal Fitness Tracker
+### 🏋️ Daily Fit – Personal Fitness Tracker
 
-A Python-based application for tracking personal fitness information using CSV data.
+A personal fitness tracking web application developed using Python and Django.
+
+**✨ Key Features**
+- User registration and authentication.
+- Add, view, edit and delete fitness records.
+- Weekly fitness progress analytics.
+- BMI calculation and estimated calorie calculation.
+- PostgreSQL database integration.
+
+**Technologies**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![CSV](https://img.shields.io/badge/CSV-4A8B68?style=flat)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-[🔗 View Source Code](https://github.com/BodiTejaswini/fitnesstracker)
+[🔗 View Source Code](https://github.com/BodiTejaswini/fitnesstracker) · [🚀 Live Demo](https://fitnesstracker-29j1.onrender.com)
 
 ### 🍱 Cross-Platform Food Catalog
 
-A food catalog application built using React Native, Expo and JavaScript.
+A cross-platform food catalog application built using React Native, Expo and JavaScript.
+
+**✨ Key Features**
+- Browse food items and categories.
+- Dynamic food listing.
+- Context API for state management.
+
+**Technologies**
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
